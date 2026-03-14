@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="FreshRoute — Hyperlocal farm-to-table delivery platform connecting local farmers directly with urban consumers. Fresh produce, zero middlemen, same-day delivery.">
+    <meta name="keywords"
+        content="farm to table, local produce, organic delivery, fresh vegetables, farmer market, hyperlocal delivery">
+    <meta name="author" content="FreshRoute Team">
+    <title>FreshRoute — Farm to Table, Freshness Guaranteed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Particles -->
+    <div class="bg-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="header" id="header">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo" id="logo-home">
+                <div class="logo-icon">🌱</div>
+                Fresh<span>Route</span>
+            </a>
+
+            <nav class="nav-tabs" id="navTabs">
+                <button class="nav-tab active" data-tab="home" id="nav-home">Home</button>
+                <button class="nav-tab" data-tab="about" id="nav-about">About Us</button>
+                <button class="nav-tab" data-tab="services" id="nav-services">Services</button>
+                <button class="nav-tab" data-tab="how-it-works" id="nav-how">How It Works</button>
+                <button class="nav-tab" data-tab="farmers" id="nav-farmers">Our Farmers</button>
+                <button class="nav-tab" data-tab="pricing" id="nav-pricing">Pricing</button>
+                <button class="nav-tab" data-tab="contact" id="nav-contact">Contact Us</button>
+            </nav>
+
+            <div class="nav-search">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Search..." autocomplete="off">
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Search Results Overlay -->
+    <div class="search-results" id="searchResults"></div>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+
+        <!-- ===================== HOME TAB ===================== -->
+        <section class="tab-page active" id="page-home">
+
+            <!-- Hero -->
+            <div class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <span class="pulse-dot"></span>
+                            Now Delivering in 12 Cities
+                        </div>
+                        <h1>From the Farm<br>to Your <span class="gradient-text">Table</span></h1>
+                        <p>FreshRoute connects you directly with local farmers within 50km of your home. Skip the
+                            middlemen, reduce food waste, and enjoy the freshest produce delivered the same day it's
+                            harvested.</p>
+                        <div class="hero-buttons">
+                            <a href="#" class="btn btn-primary" data-navigate="services">
+                                🥬 Explore Services
+                            </a>
+                            <a href="#" class="btn btn-secondary" data-navigate="how-it-works">
+                                How It Works →
+                            </a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="hero-stat">
+                                <h3><span class="counter" data-target="500">0</span>+</h3>
+                                <p>Local Farmers</p>
+                            </div>
+                            <div class="hero-stat">
+                                <h3><span class="counter" data-target="25000">0</span>+</h3>
+                                <p>Happy Customers</p>
+                            </div>
+                            <div class="hero-stat">
+                                <h3><span class="counter" data-target="98">0</span>%</h3>
+                                <p>Freshness Score</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Cards on Hero -->
+                <div class="hero-image">
+                    <div class="floating-card card-1">
+                        <div class="card-stat">🥕 Fresh Today</div>
+                        <div class="card-label">Harvested 3 hours ago</div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-stat">⭐ 4.9 / 5</div>
+                        <div class="card-label">Customer Rating</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div class="section">
+                <div class="container">
+                    <div class="section-header reveal">
+                        <span class="section-badge">Why FreshRoute?</span>
+                        <h2 class="section-title">A Smarter Way to Eat Fresh</h2>
+                        <p class="section-subtitle">We're not just delivering groceries — we're building a sustainable
+                            food ecosystem that benefits everyone.</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card reveal">
+                            <div class="feature-icon">🚜</div>
+                            <h3>Direct from Farmers</h3>
+                            <p>No middlemen. Produce goes from the farm to your kitchen in under 12 hours, preserving
+                                nutrients and flavor at peak freshness.</p>
+                        </div>
+                        <div class="feature-card reveal">
+                            <div class="feature-icon">📱</div>
+                            <h3>Real-Time Tracking</h3>
+                            <p>Track your order from harvest to doorstep with live GPS. Know exactly when your fresh
+                                produce will arrive at your home.</p>
+                        </div>
+                        <div class="feature-card reveal">
+                            <div class="feature-icon">🌍</div>
+                            <h3>Reduce Food Waste</h3>
+                            <p>Our smart demand-based system reduces food waste by 60% compared to traditional supply
+                                chains. Order what you need, get what's fresh.</p>
+                        </div>
+                        <div class="feature-card reveal">
+                            <div class="feature-icon">💰</div>
+                            <h3>Fair Pricing</h3>
+                            <p>Farmers earn 40% more than retail channels. Consumers pay 15-25% less than organic
+                                stores. Everyone wins with transparent pricing.</p>
+                        </div>
+                        <div class="feature-card reveal">
+                            <div class="feature-icon">🧪</div>
+                            <h3>Quality Certified</h3>
+                            <p>Every farm is inspected and certified. We test for pesticides, freshness, and quality to
+                                ensure you get only the best produce.</p>
+                        </div>
+                        <div class="feature-card reveal">
+                            <div class="feature-icon">♻️</div>
+                            <h3>Eco-Friendly Packaging</h3>
+                            <p>100% biodegradable packaging made from sugarcane fiber. Zero plastic. Return our reusable
+                                crates for a discount on your next order.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="section">
+                <div class="container">
+                    <div class="section-header reveal">
+                        <span class="section-badge">Testimonials</span>
+                        <h2 class="section-title">What Our Customers Say</h2>
+                        <p class="section-subtitle">Real stories from people who made the switch to locally-sourced,
+                            farm-fresh produce.</p>
+                    </div>
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card reveal">
+                            <div class="quote-icon">❝</div>
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p>"FreshRoute changed the way my family eats. The vegetables taste completely different
+                                from what we got at the supermarket — they actually taste like real food."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">AK</div>
+                                <div>
+                                    <h4>Anita Kapoor</h4>
+                                    <span>Mumbai, Customer since 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card reveal">
+                            <div class="quote-icon">❝</div>
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p>"As a farmer, I used to lose 35% to middlemen. With FreshRoute, I earn more and my
+                                produce reaches customers the same day. It's a game-changer for small farms."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">RS</div>
+                                <div>
+                                    <h4>Rajesh Sharma</h4>
+                                    <span>Pune, Partner Farmer</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card reveal">
+                            <div class="quote-icon">❝</div>
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p>"The subscription plan saves me time every week. I love that I can customize my basket
+                                and even visit the farms on weekends. Truly transparent sourcing."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">PM</div>
+                                <div>
+                                    <h4>Priya Mehta</h4>
+                                    <span>Bangalore, Premium Member</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ABOUT US TAB ===================== -->
+        <section class="tab-page" id="page-about">
+            <div style="padding-top: 100px;"></div>
+
+            <!-- Our Story -->
+            <div class="section">
+                <div class="container">
+                    <div class="about-story reveal">
+                        <div class="about-story-image">
+                            <img id="about-img" src="farm-hero.png"
+                                alt="FreshRoute farm-to-table concept showing fresh vegetables and a farmer's field">
+                        </div>
+                        <div class="about-story-content">
+                            <span class="section-badge">Our Story</span>
+                            <h2>Born from a Simple Question</h2>
+                            <p>In 2023, our founders visited a small farm outside Ahmedabad and asked the farmer:
+                                <strong>"Why does a tomato cost ₹10 at your farm but ₹40 at the store?"</strong> The
+                                answer revealed a broken supply chain with 4–5 middlemen, each taking a cut while food
+                                quality deteriorated.
+                            </p>
+                            <p>That question became FreshRoute — a technology platform that directly connects farmers
+                                with urban consumers. We eliminate the inefficiency, reduce waste, and ensure both
+                                farmers and consumers get a fair deal.</p>
+                            <p>Today, FreshRoute operates in <strong>12 cities</strong> across India, working with over
+                                <strong>500 farmers</strong> and serving <strong>25,000+ households</strong> every week.
+                                Our mission is simple: make fresh, local food accessible to everyone while ensuring
+                                farmers earn what they deserve.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Mission & Vision -->
+                    <div class="mission-vision reveal">
+                        <div class="mv-card">
+                            <div class="mv-icon">🎯</div>
+                            <h3>Our Mission</h3>
+                            <p>To eliminate the distance between the farm and the table — financially, logistically, and
+                                emotionally. We create transparent, technology-driven food supply chains that benefit
+                                both producers and consumers while reducing environmental impact.</p>
+                        </div>
+                        <div class="mv-card">
+                            <div class="mv-icon">🔭</div>
+                            <h3>Our Vision</h3>
+                            <p>A world where every family has access to locally-grown, chemical-free produce at fair
+                                prices, and every farmer has a dignified, sustainable livelihood. By 2028, we aim to
+                                serve 100 cities and partner with 10,000 farmers.</p>
+                        </div>
+                    </div>
+
+                    <!-- Team -->
+                    <div class="section-header reveal">
+                        <span class="section-badge">Leadership</span>
+                        <h2 class="section-title">Meet the Team</h2>
+                        <p class="section-subtitle">Passionate people building bridges between farms and families.</p>
+                    </div>
+                    <div class="team-grid">
+                        <div class="team-card reveal">
+                            <div class="team-avatar">👨‍💼</div>
+                            <h4>Kashyap Thacker</h4>
+                            <p class="team-role">CEO & Co-Founder</p>
+                            <p class="team-desc">Former agri-tech researcher at IIT Bombay. 8 years in supply chain
+                                innovation. Leads company vision and strategy.</p>
+                        </div>
+                        <div class="team-card reveal">
+                            <div class="team-avatar">👨‍💻</div>
+                            <h4>Rishit Desai</h4>
+                            <p class="team-role">CTO & Co-Founder</p>
+                            <p class="team-desc">Full-stack engineer and data scientist. Built the logistics algorithm
+                                that powers our same-day delivery promise.</p>
+                        </div>
+                        <div class="team-card reveal">
+                            <div class="team-avatar">👨‍🌾</div>
+                            <h4>Mahir Raval</h4>
+                            <p class="team-role">Head of Farmer Relations</p>
+                            <p class="team-desc">Third-generation farmer turned business strategist. Manages our network
+                                of 500+ partner farms across India.</p>
+                        </div>
+                        <div class="team-card reveal">
+                            <div class="team-avatar">👨‍🎨</div>
+                            <h4>Kshitij Jain</h4>
+                            <p class="team-role">Head of Design & UX</p>
+                            <p class="team-desc">Award-winning product designer. Creates the intuitive experiences that
+                                make ordering fresh produce effortless.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SERVICES TAB ===================== -->
+        <section class="tab-page" id="page-services">
+            <div style="padding-top: 100px;"></div>
+            <div class="section">
+                <div class="container">
+                    <div class="section-header reveal">
+                        <span class="section-badge">What We Offer</span>
+                        <h2 class="section-title">Our Services</h2>
+                        <p class="section-subtitle">From daily deliveries to immersive farm experiences — we've built
+                            services around how you want to eat.</p>
+                    </div>
+                    <div class="services-grid">
+                        <div class="service-card reveal">
+                            <span class="service-number">01</span>
+                            <div class="service-icon">🥦</div>
+                            <h3>Daily Fresh Delivery</h3>
+                            <p>Get farm-fresh fruits, vegetables, dairy, and eggs delivered to your doorstep every
+                                morning before 9 AM. Harvested the previous evening.</p>
+                            <ul>
+                                <li>Order by 8 PM for next-day delivery</li>
+                                <li>Choose from 200+ seasonal items</li>
+                                <li>Flexible scheduling and pausing</li>
+                                <li>Real-time GPS delivery tracking</li>
+                            </ul>
+                        </div>
+                        <div class="service-card reveal">
+                            <span class="service-number">02</span>
+                            <div class="service-icon">📦</div>
+                            <h3>Weekly Subscription Boxes</h3>
+                            <p>Curated boxes of seasonal produce delivered weekly. Choose from three box sizes and
+                                customize what goes in based on your family's preferences.</p>
+                            <ul>
+                                <li>Small (2-person), Medium (4-person), Large (6+ person)</li>
+                                <li>Customize items and quantities</li>
+                                <li>Recipe cards with farm stories included</li>
+                                <li>Save 20% compared to individual orders</li>
+                            </ul>
+                        </div>
+                        <div class="service-card reveal">
+                            <span class="service-number">03</span>
+                            <div class="service-icon">🏡</div>
+                            <h3>Farm Visit Experiences</h3>
+                            <p>Visit the farms where your food grows. Educational weekend tours for families, couples,
+                                and school groups with hands-on farming activities.</p>
+                            <ul>
+                                <li>Weekend tours (Saturday & Sunday)</li>
+                                <li>Pick-your-own produce sessions</li>
+                                <li>Farm-to-table cooking workshops</li>
+                                <li>Special school educational programs</li>
+                            </ul>
+                        </div>
+                        <div class="service-card reveal">
+                            <span class="service-number">04</span>
+                            <div class="service-icon">🏢</div>
+                            <h3>Corporate Pantry Program</h3>
+                            <p>Fresh fruit and snack deliveries for offices. Keep your team healthy and productive with
+                                curated workplace wellness baskets delivered weekly.</p>
+                            <ul>
+                                <li>Custom basket sizes for any team</li>
+                                <li>Bi-weekly and weekly frequencies</li>
+                                <li>Branded wellness program integration</li>
+                                <li>Volume discounts for 50+ employees</li>
+                            </ul>
+                        </div>
+                        <div class="service-card reveal">
+                            <span class="service-number">05</span>
+                            <div class="service-icon">🎁</div>
+                            <h3>Gift Baskets & Seasonal Specials</h3>
+                            <p>Premium farm-fresh gift baskets for festivals, birthdays, and corporate gifting.
+                                Handcrafted with artisan products from our partner farms.</p>
+                            <ul>
+                                <li>Curated for festivals: Diwali, Christmas, Holi</li>
+                                <li>Custom branding for corporate gifts</li>
+                                <li>Artisan jams, honey, and pickles included</li>
+                                <li>Pan-India delivery available</li>
+                            </ul>
+                        </div>
+                        <div class="service-card reveal">
+                            <span class="service-number">06</span>
+                            <div class="service-icon">🌾</div>
+                            <h3>Adopt-a-Farm Plot</h3>
+                            <p>Lease a small plot on a partner farm. Choose what's grown, get regular updates, and
+                                receive your harvest delivered monthly. True farm-to-table ownership.</p>
+                            <ul>
+                                <li>500 sq.ft. or 1000 sq.ft. plots</li>
+                                <li>Monthly photo & video updates</li>
+                                <li>Choose your crops from 50+ varieties</li>
+                                <li>Visit your plot anytime</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== HOW IT WORKS TAB ===================== -->
+        <section class="tab-page" id="page-how-it-works">
+            <div style="padding-top: 100px;"></div>
+            <div class="section">
+                <div class="container">
+                    <div class="section-header reveal">
+                        <span class="section-badge">Simple Process</span>
+                        <h2 class="section-title">How FreshRoute Works</h2>
+                        <p class="section-subtitle">From browsing to doorstep — here's how your food gets to you in just
+                            four simple steps.</p>
+                    </div>
+
+                    <div class="steps-container">
+                        <div class="step-item reveal">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <div class="step-icon">📱</div>
+                                <h3>Browse & Select</h3>
+                                <p>Open FreshRoute and browse through hundreds of seasonal items from farms near you.
+                                    Each product shows the farm name, harvest date, distance, and freshness rating.
+                                    Filter by organic, price, or dietary preferences. Our intelligent recommendation
+                                    engine suggests items based on your purchase history and what's in peak season.</p>
+                            </div>
+                        </div>
+                        <div class="step-item reveal">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <div class="step-icon">🧺</div>
+                                <h3>Build Your Basket</h3>
+                                <p>Add items to your basket and choose your delivery slot. Our Smart Basket feature
+                                    auto-fills your regular weekly items with one tap. You can customize quantities down
+                                    to 100g increments, add special requests for the farmer, and choose between standard
+                                    or eco-premium packaging options.</p>
+                            </div>
+                        </div>
+                        <div class="step-item reveal">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <div class="step-icon">🌾</div>
+                                <h3>Harvest & Pack</h3>
+                                <p>Your order is relayed to the farm in real-time. The farmer harvests your produce
+                                    fresh — not from cold storage. Our quality team inspects each item at the farm-level
+                                    hub, grades it for freshness, and packs it in our biodegradable crates. Average time
+                                    from harvest to packing: just 2 hours.</p>
+                            </div>
+                        </div>
+                        <div class="step-item reveal">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <div class="step-icon">🚛</div>
+                                <h3>Deliver to Your Door</h3>
+                                <p>Our cold-chain delivery fleet picks up from hub and delivers to your doorstep within
+                                    the time slot you selected. Track your delivery live on the map. Rate the freshness
+                                    of each item — your feedback directly helps farmers improve. Average delivery time:
+                                    under 4 hours from harvest.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Decision Structure / Flow Diagram -->
+                    <div class="decision-flow reveal">
+                        <div class="section-header">
+                            <span class="section-badge">Decision Structure</span>
+                            <h3>Our Smart Order Routing System</h3>
+                            <p class="section-subtitle">The business logic behind every FreshRoute order — a
+                                decision-tree that ensures freshness, fairness, and efficiency.</p>
+                        </div>
+                        <div class="flow-diagram">
+                            <div class="flow-node">
+                                <div class="node-icon">📋</div>
+                                <div class="node-label">Order Placed</div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-node decision">
+                                <div class="node-icon">🤔</div>
+                                <div class="node-label">In Stock?</div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-node">
+                                <div class="node-icon">🌾</div>
+                                <div class="node-label">Assign Farm</div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-node decision">
+                                <div class="node-icon">✅</div>
+                                <div class="node-label">Quality OK?</div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-node">
+                                <div class="node-icon">📦</div>
+                                <div class="node-label">Pack & Ship</div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-node">
+                                <div class="node-icon">🏠</div>
+                                <div class="node-label">Delivered!</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== OUR FARMERS TAB ===================== -->
+        <section class="tab-page" id="page-farmers">
+            <div style="padding-top: 100px;"></div>
+            <div class="section">
+                <div class="container">
+                    <div class="section-header reveal">
+                        <span class="section-badge">Our Partners</span>
+                        <h2 class="section-title">Meet Our Farmers</h2>
+                        <p class="section-subtitle">The heart of FreshRoute — real farmers growing real food for your
+                            family. Each one is personally vetted and quality-certified.</p>
+                    </div>
+                    <div class="farmers-grid">
+                        <div class="farmer-card reveal">
+                            <div class="farmer-image" style="background: linear-gradient(135deg, #2d6a4f, #40916c);">
+                                🧑‍🌾
+                                <span class="farmer-badge">✓ Verified</span>
+                            </div>
+                            <div class="farmer-info">
+                                <h3>Ramesh Kumawat</h3>
+                                <p class="farmer-location">📍 Nashik, Maharashtra • 35 km away</p>
+                                <div class="farmer-produce">
+                                    <span class="produce-tag">Tomatoes</span>
+                                    <span class="produce-tag">Onions</span>
+                                    <span class="produce-tag">Grapes</span>
+                                    <span class="produce-tag">Pomegranate</span>
+                                </div>
+                            </div>
+                            <div class="farmer-stats">
+                                <div class="stat">
+                                    <div class="stat-value">4.9 ⭐</div>
+                                    <div class="stat-label">Rating</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">2,400+</div>
+                                    <div class="stat-label">Orders</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">Since 2023</div>
+                                    <div class="stat-label">Partner</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="farmer-card reveal">
+                            <div class="farmer-image" style="background: linear-gradient(135deg, #1b4332, #2d6a4f);">
+                                👩‍🌾
+                                <span class="farmer-badge">✓ Organic</span>
+                            </div>
+                            <div class="farmer-info">
+                                <h3>Lakshmi Devi</h3>
+                                <p class="farmer-location">📍 Ramanagara, Karnataka • 42 km away</p>
+                                <div class="farmer-produce">
+                                    <span class="produce-tag">Spinach</span>
+                                    <span class="produce-tag">Coriander</span>
+                                    <span class="produce-tag">Mint</span>
+                                    <span class="produce-tag">Curry Leaves</span>
+                                </div>
+                            </div>
+                            <div class="farmer-stats">
+                                <div class="stat">
+                                    <div class="stat-value">5.0 ⭐</div>
+                                    <div class="stat-label">Rating</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">1,800+</div>
+                                    <div class="stat-label">Orders</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">Since 2024</div>
+                                    <div class="stat-label">Partner</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="farmer-card reveal">
+                            <div class="farmer-image" style="background: linear-gradient(135deg, #40916c, #52b788);">
+                                👨‍🌾
+                                <span class="farmer-badge">✓ Verified</span>
+                            </div>
+                            <div class="farmer-info">
+                                <h3>Suresh Yadav</h3>
+                                <p class="farmer-location">📍 Lonavala, Maharashtra • 28 km away</p>
+                                <div class="farmer-produce">
+                                    <span class="produce-tag">Carrots</span>
+                                    <span class="produce-tag">Beetroot</span>
+                                    <span class="produce-tag">Peas</span>
+                                    <span class="produce-tag">Beans</span>
+                                </div>
+                            </div>
+                            <div class="farmer-stats">
+                                <div class="stat">
+                                    <div class="stat-value">4.8 ⭐</div>
+                                    <div class="stat-label">Rating</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">3,100+</div>
+                                    <div class="stat-label">Orders</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">Since 2023</div>
+                                    <div class="stat-label">Partner</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="farmer-card reveal">
+                            <div class="farmer-image" style="background: linear-gradient(135deg, #2d6a4f, #1b4332);">
+                                🧑‍🌾
+                                <span class="farmer-badge">✓ Organic</span>
+                            </div>
+                            <div class="farmer-info">
+                                <h3>Amrita Bisht</h3>
+                                <p class="farmer-location">📍 Dehradun, Uttarakhand • 50 km away</p>
+                                <div class="farmer-produce">
+                                    <span class="produce-tag">Apples</span>
+                                    <span class="produce-tag">Peaches</span>
+                                    <span class="produce-tag">Honey</span>
+                                    <span class="produce-tag">Herbs</span>
+                                </div>
+                            </div>
+                            <div class="farmer-stats">
+                                <div class="stat">
+                                    <div class="stat-value">4.9 ⭐</div>
+                                    <div class="stat-label">Rating</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">950+</div>
+                                    <div class="stat-label">Orders</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">Since 2024</div>
+                                    <div class="stat-label">Partner</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="farmer-card reveal">
+                            <div class="farmer-image" style="background: linear-gradient(135deg, #52b788, #40916c);">
+                                👩‍🌾
+                                <span class="farmer-badge">✓ Verified</span>
+                            </div>
+                            <div class="farmer-info">
+                                <h3>Kavitha Naidu</h3>
+                                <p class="farmer-location">📍 Anantapur, Andhra Pradesh • 38 km away</p>
+                                <div class="farmer-produce">
+                                    <span class="produce-tag">Rice</span>
+                                    <span class="produce-tag">Millets</span>
+                                    <span class="produce-tag">Groundnuts</span>
+                                    <span class="produce-tag">Chillies</span>
+                                </div>
+                            </div>
+                            <div class="farmer-stats">
+                                <div class="stat">
+                                    <div class="stat-value">4.7 ⭐</div>
+                                    <div class="stat-label">Rating</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">2,200+</div>
+                                    <div class="stat-label">Orders</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">Since 2023</div>
+                                    <div class="stat-label">Partner</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="farmer-card reveal">
+                            <div class="farmer-image" style="background: linear-gradient(135deg, #1b4332, #40916c);">
+                                👨‍🌾
+                                <span class="farmer-badge">✓ Organic</span>
+                            </div>
+                            <div class="farmer-info">
+                                <h3>Manjeet Gill</h3>
+                                <p class="farmer-location">📍 Ludhiana, Punjab • 45 km away</p>
+                                <div class="farmer-produce">
+                                    <span class="produce-tag">Wheat</span>
+                                    <span class="produce-tag">Potatoes</span>
+                                    <span class="produce-tag">Mustard</span>
+                                    <span class="produce-tag">Dairy</span>
+                                </div>
+                            </div>
+                            <div class="farmer-stats">
+                                <div class="stat">
+                                    <div class="stat-value">4.8 ⭐</div>
+                                    <div class="stat-label">Rating</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">1,600+</div>
+                                    <div class="stat-label">Orders</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-value">Since 2024</div>
+                                    <div class="stat-label">Partner</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PRICING TAB ===================== -->
+        <section class="tab-page" id="page-pricing">
+            <div style="padding-top: 100px;"></div>
+            <div class="section">
+                <div class="container">
+                    <div class="section-header reveal">
+                        <span class="section-badge">Simple Pricing</span>
+                        <h2 class="section-title">Choose Your Plan</h2>
+                        <p class="section-subtitle">No hidden fees. No long-term contracts. Start with free delivery on
+                            your first order.</p>
+                    </div>
+                    <div class="pricing-grid">
+                        <!-- Free Plan -->
+                        <div class="pricing-card reveal">
+                            <h3>Starter</h3>
+                            <p class="pricing-desc">Perfect for trying FreshRoute — order whenever you want with no
+                                commitment.</p>
+                            <div class="price">Free <span>to join</span></div>
+                            <p class="price-note">Pay per order + ₹49 delivery fee</p>
+                            <ul class="pricing-features">
+                                <li><span class="check">✓</span> Access to 200+ seasonal items</li>
+                                <li><span class="check">✓</span> Next-day delivery</li>
+                                <li><span class="check">✓</span> Farm origin transparency</li>
+                                <li><span class="check">✓</span> Real-time order tracking</li>
+                                <li class="disabled"><span class="check">✗</span> Free delivery</li>
+                                <li class="disabled"><span class="check">✗</span> Priority morning slots</li>
+                                <li class="disabled"><span class="check">✗</span> Farm visit access</li>
+                            </ul>
+                            <a href="#" class="btn btn-secondary" data-navigate="contact">Get Started</a>
+                        </div>
+
+                        <!-- Pro Plan -->
+                        <div class="pricing-card featured reveal">
+                            <span class="popular-tag">Most Popular</span>
+                            <h3>FreshPass</h3>
+                            <p class="pricing-desc">For families who want consistent freshness with free delivery and
+                                exclusive perks.</p>
+                            <div class="price">₹499 <span>/ month</span></div>
+                            <p class="price-note">Billed monthly, cancel anytime</p>
+                            <ul class="pricing-features">
+                                <li><span class="check">✓</span> Everything in Starter</li>
+                                <li><span class="check">✓</span> Unlimited free delivery</li>
+                                <li><span class="check">✓</span> Priority 6 AM – 9 AM slots</li>
+                                <li><span class="check">✓</span> 10% discount on all items</li>
+                                <li><span class="check">✓</span> Weekly recipe cards</li>
+                                <li><span class="check">✓</span> 1 free farm visit / quarter</li>
+                                <li class="disabled"><span class="check">✗</span> Adopt-a-Plot access</li>
+                            </ul>
+                            <a href="#" class="btn btn-primary" data-navigate="contact">Subscribe Now</a>
+                        </div>
+
+                        <!-- Premium Plan -->
+                        <div class="pricing-card reveal">
+                            <h3>HarvestClub</h3>
+                            <p class="pricing-desc">The ultimate farm-to-table experience with exclusive access and
+                                maximum savings.</p>
+                            <div class="price">₹1,499 <span>/ month</span></div>
+                            <p class="price-note">Billed monthly, cancel anytime</p>
+                            <ul class="pricing-features">
+                                <li><span class="check">✓</span> Everything in FreshPass</li>
+                                <li><span class="check">✓</span> 20% discount on all items</li>
+                                <li><span class="check">✓</span> Adopt-a-Plot access (500 sq.ft.)</li>
+                                <li><span class="check">✓</span> Unlimited farm visits</li>
+                                <li><span class="check">✓</span> Artisan products included monthly</li>
+                                <li><span class="check">✓</span> Dedicated account manager</li>
+                                <li><span class="check">✓</span> Early access to seasonal produce</li>
+                            </ul>
+                            <a href="#" class="btn btn-secondary" data-navigate="contact">Join Club</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACT US TAB ===================== -->
+        <section class="tab-page" id="page-contact">
+            <div style="padding-top: 100px;"></div>
+            <div class="section">
+                <div class="container">
+                    <div class="section-header reveal">
+                        <span class="section-badge">Get in Touch</span>
+                        <h2 class="section-title">Contact Us</h2>
+                        <p class="section-subtitle">Have questions? Want to partner with us? We'd love to hear from you.
+                        </p>
+                    </div>
+
+                    <div class="contact-layout">
+                        <div class="contact-info reveal">
+                            <h2>Let's Start a Conversation</h2>
+                            <p>Whether you're a consumer looking for fresh produce, a farmer wanting to join our
+                                platform, or a business seeking corporate wellness solutions — we're here to help.</p>
+
+                            <div class="contact-detail">
+                                <div class="contact-icon">📍</div>
+                                <div>
+                                    <h4>Headquarters</h4>
+                                    <p>FreshRoute Technologies Pvt. Ltd.<br>5th Floor, Mondeal Heights, SG
+                                        Highway<br>Ahmedabad, Gujarat 380015, India</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon">📞</div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+91 20 6789 1234 (Office)<br>+91 800 FRESH 00 (Toll-Free)</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon">✉️</div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>hello@freshrouteahemdabad.in (General)<br>partners@freshrouteahemdabad.in
+                                        (Farmers)<br>corporate@freshrouteahemdabad.in (Business)</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon">🕐</div>
+                                <div>
+                                    <h4>Working Hours</h4>
+                                    <p>Monday – Saturday: 8:00 AM – 8:00 PM<br>Sunday: 9:00 AM – 5:00 PM</p>
+                                </div>
+                            </div>
+
+                            <div class="social-links">
+                                <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                                <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                                <a href="#" class="social-link" aria-label="Instagram">📸</a>
+                                <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                                <a href="#" class="social-link" aria-label="YouTube">🎬</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-form-card reveal">
+                            <form id="contactForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="firstName">First Name *</label>
+                                        <input type="text" id="firstName" name="firstName" required
+                                            placeholder="Enter your first name">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="lastName">Last Name *</label>
+                                        <input type="text" id="lastName" name="lastName" required
+                                            placeholder="Enter your last name">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required placeholder="you@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX">
+                                </div>
+                                <div class="form-group">
+                                    <label for="subject">I'm interested in...</label>
+                                    <select id="subject" name="subject">
+                                        <option value="">Select a topic</option>
+                                        <option value="consumer">Ordering Fresh Produce</option>
+                                        <option value="farmer">Becoming a Partner Farmer</option>
+                                        <option value="corporate">Corporate Wellness Program</option>
+                                        <option value="press">Press & Media Inquiry</option>
+                                        <option value="careers">Career Opportunities</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Your Message *</label>
+                                    <textarea id="message" name="message" required
+                                        placeholder="Tell us how we can help..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary" id="submitBtn"
+                                    style="width: 100%; justify-content: center;">
+                                    Send Message 📨
+                                </button>
+                            </form>
+                            <div class="form-success" id="formSuccess">
+                                <div class="success-icon">✅</div>
+                                <h3>Message Sent!</h3>
+                                <p>Thank you for reaching out. Our team will respond within 24 hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">🌱</div>
+                        Fresh<span>Route</span>
+                    </div>
+                    <p>Connecting farms to families. Fresh produce, zero middlemen, delivered to your doorstep the same
+                        day it's harvested.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#" data-navigate="about">About Us</a>
+                    <a href="#" data-navigate="farmers">Our Farmers</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="#" data-navigate="services">Daily Delivery</a>
+                    <a href="#" data-navigate="services">Subscription Boxes</a>
+                    <a href="#" data-navigate="services">Farm Visits</a>
+                    <a href="#" data-navigate="pricing">Pricing</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="#" data-navigate="contact">Contact Us</a>
+                    <a href="#" data-navigate="how-it-works">FAQ</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreshRoute Technologies Pvt. Ltd. All rights reserved.</p>
+                <p>Made with 🌿 for a healthier planet.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
